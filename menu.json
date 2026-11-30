@@ -1,6 +1,6 @@
 {
  "mensa": "Mensa Campo",
- "date": "Fri 27 Nov 2026",
+ "date": "Mon 30 Nov 2026",
  "items": [
   {
    "name_de": "Pizza \"Margherita\"",
@@ -13,8 +13,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pizza \"Pollo\"",
-   "name_en": "Pizza Pollo",
+   "name_de": "Pizza \"Spinat\"",
+   "name_en": "Pizza spinach",
    "category": "Special",
    "kcal": 800,
    "protein": 32,
@@ -23,18 +23,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Naturreis-Pfanne \"Athen\" mit vegane Tzatziki",
-   "name_en": "Brown rice pan Athen with vegane Tzatziki",
-   "category": "Main",
-   "kcal": 620,
-   "protein": 16,
-   "carbs": 100,
-   "fat": 14,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Blauer Wittling mit Senf-Kräutersauce",
-   "name_en": "Blauer Wittling with mustard herbs sauce",
+   "name_de": "Rosenkohl-Senf-Frikassee",
+   "name_en": "Rosenkohl mustard Frikassee",
    "category": "Main",
    "kcal": 600,
    "protein": 24,
@@ -43,23 +33,13 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Vegetarischer Zwiebelkuchen mit Kürbis",
-   "name_en": "Vegetarischer onion cake with pumpkin",
+   "name_de": "Schweineschnitzel mit Champignonsauce",
+   "name_en": "Pork schnitzel with mushroom sauce",
    "category": "Main",
-   "kcal": 600,
-   "protein": 24,
-   "carbs": 72,
-   "fat": 22,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Putengeschnetzeltes mit Erbsen und Mango",
-   "name_en": "Putengeschnetzeltes with peas and Mango",
-   "category": "Main",
-   "kcal": 620,
-   "protein": 40,
-   "carbs": 70,
-   "fat": 18,
+   "kcal": 560,
+   "protein": 34,
+   "carbs": 28,
+   "fat": 33,
    "note": "Rough estimate"
   },
   {
@@ -73,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Blattspinat Kaisergemüse, Mediterranes Pfannengemüse",
-   "name_en": "Blatt spinach mixed vegetables , Mediterranes pan n vegetables",
+   "name_de": "Fingermöhren Blumenkohlgemüse",
+   "name_en": "Finger carrots cauliflower vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -83,18 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Potato Wedges",
-   "name_en": "Potato Wedges",
-   "category": "Side",
-   "kcal": 150,
-   "protein": 4,
-   "carbs": 25,
-   "fat": 3,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Bio Salzkartoffeln Reis, Couscous",
-   "name_en": "Organic Salz potatoes rice, Couscous",
+   "name_de": "Basmatireis Naturreis-Pfanne \"Athen\", Bulgur, Bio Spätzle Nudeln",
+   "name_en": "Basmati rice brown rice pan Athen, Bulgur, organic spaetzle noodles",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -103,8 +73,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Fruchtquark",
-   "name_en": "Fruchtquark",
+   "name_de": "Pommes-frites",
+   "name_en": "Fries frites",
+   "category": "Side",
+   "kcal": 260,
+   "protein": 8,
+   "carbs": 52,
+   "fat": 2,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Obst",
+   "name_en": "Fruit",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -113,13 +93,23 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Süßes Schmankerl Milchreis",
-   "name_en": "Süßes Schmankerl Milchreis",
-   "category": "Dessert",
-   "kcal": 220,
-   "protein": 6,
-   "carbs": 34,
+   "name_de": "Linseneintopf",
+   "name_en": "Lentils stew",
+   "category": "Soup",
+   "kcal": 230,
+   "protein": 7,
+   "carbs": 32,
    "fat": 7,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Frische Bio Dinkel-Pasta Gorgonzolasauce, Sojahacksauce \"Bolognese Art\", Hähnchenbruststreifen in Champignon-Rahmsauce, Schweinegeschnetzeltes \"asiatische Art\" mit Kokosmilch, Rucola-Mandel-Pesto, Tomaten-Sugo",
+   "name_en": "Fresh organic Dinkel Pasta Gorgonzolasauce, Sojahacksauce Bolognese style, chicken breast strips in mushroom cream sauce , pork geschnetzeltes asiatische style with coconut milch, Rucola almond Pesto, tomato Sugo",
+   "category": "Buffet",
+   "kcal": 150,
+   "protein": 5,
+   "carbs": 12,
+   "fat": 9,
    "note": "Rough estimate"
   },
   {
@@ -133,13 +123,13 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Red Thai-Geschnetzeltes mit Schweinefleisch, Champignons a la creme, Gorgonzolasauce, Tofucurry \"Sumatra\", Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta Red Thai Geschnetzeltes with pork fleisch, mushroom s a la creme, Gorgonzolasauce, Tofucurry Sumatra, tomato Sugo, basil Pesto",
-   "category": "Buffet",
-   "kcal": 150,
-   "protein": 5,
-   "carbs": 12,
-   "fat": 9,
+   "name_de": "Risotto \"Apfel-Kürbis\" mit Hähnchenbruststreifen",
+   "name_en": "Risotto Apfel pumpkin with chicken breast strips",
+   "category": "Pan",
+   "kcal": 620,
+   "protein": 40,
+   "carbs": 70,
+   "fat": 18,
    "note": "Rough estimate"
   }
  ]

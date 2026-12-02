@@ -1,7 +1,17 @@
 {
  "mensa": "Mensa Campo",
- "date": "Mon 30 Nov 2026",
+ "date": "Wed 02 Dec 2026",
  "items": [
+  {
+   "name_de": "Pizza Tomate Mozzarella",
+   "name_en": "Pizza tomato Mozzarella",
+   "category": "Special",
+   "kcal": 800,
+   "protein": 32,
+   "carbs": 100,
+   "fat": 28,
+   "note": "Rough estimate"
+  },
   {
    "name_de": "Pizza \"Margherita\"",
    "name_en": "Pizza Margherita",
@@ -13,33 +23,23 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pizza \"Spinat\"",
-   "name_en": "Pizza spinach",
-   "category": "Special",
-   "kcal": 800,
-   "protein": 32,
-   "carbs": 100,
+   "name_de": "Weizen-Frikadelle mit Apfel-Meerrettichsauce",
+   "name_en": "Weizen meatball with Apfel Meerrettichsauce",
+   "category": "Main",
+   "kcal": 600,
+   "protein": 38,
+   "carbs": 40,
    "fat": 28,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Rosenkohl-Senf-Frikassee",
-   "name_en": "Rosenkohl mustard Frikassee",
+   "name_de": "Mettenden auf Grünkohl",
+   "name_en": "Mettenden on Grünkohl",
    "category": "Main",
    "kcal": 600,
    "protein": 24,
    "carbs": 72,
    "fat": 22,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Schweineschnitzel mit Champignonsauce",
-   "name_en": "Pork schnitzel with mushroom sauce",
-   "category": "Main",
-   "kcal": 560,
-   "protein": 34,
-   "carbs": 28,
-   "fat": 33,
    "note": "Rough estimate"
   },
   {
@@ -53,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Fingermöhren Blumenkohlgemüse",
-   "name_en": "Finger carrots cauliflower vegetables",
+   "name_de": "Mexikanisches Pfannengemüse Kaisergemüse",
+   "name_en": "Mexikanisches pan n vegetables mixed vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -63,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Basmatireis Naturreis-Pfanne \"Athen\", Bulgur, Bio Spätzle Nudeln",
-   "name_en": "Basmati rice brown rice pan Athen, Bulgur, organic spaetzle noodles",
+   "name_de": "Bio Schnittlauchkartoffeln Kartoffelpüree, Bio Fusilli Nudeln",
+   "name_en": "Organic Schnittlauch potatoes potato mash , organic Fusilli noodles",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -73,8 +73,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pommes-frites",
-   "name_en": "Fries frites",
+   "name_de": "Bio Bratkartoffeln",
+   "name_en": "Organic fried potatoes",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -93,8 +93,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Linseneintopf",
-   "name_en": "Lentils stew",
+   "name_de": "Kürbissuppe",
+   "name_en": "Pumpkin soup",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
@@ -103,8 +103,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Gorgonzolasauce, Sojahacksauce \"Bolognese Art\", Hähnchenbruststreifen in Champignon-Rahmsauce, Schweinegeschnetzeltes \"asiatische Art\" mit Kokosmilch, Rucola-Mandel-Pesto, Tomaten-Sugo",
-   "name_en": "Fresh organic Dinkel Pasta Gorgonzolasauce, Sojahacksauce Bolognese style, chicken breast strips in mushroom cream sauce , pork geschnetzeltes asiatische style with coconut milch, Rucola almond Pesto, tomato Sugo",
+   "name_de": "Frische Bio Hartweizen-Pasta Hähnchenbruststreifen in grüne Pfeffer-Rahmsauce, Tofucurry \"Sumatra\", Rinderhackfleischsauce \"Bolognese Art\", Frische Bio Dinkel-Pasta, Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Hartweizen Pasta chicken breast strips in grüne pepper cream sauce , Tofucurry Sumatra, minced beef sauce Bolognese style, fresh organic Dinkel Pasta, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,
@@ -123,13 +123,13 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Risotto \"Apfel-Kürbis\" mit Hähnchenbruststreifen",
-   "name_en": "Risotto Apfel pumpkin with chicken breast strips",
+   "name_de": "\"Feijoada\", Orangenscheibe an Reis",
+   "name_en": "Feijoada, Orangenscheibe an rice",
    "category": "Pan",
    "kcal": 620,
-   "protein": 40,
-   "carbs": 70,
-   "fat": 18,
+   "protein": 16,
+   "carbs": 100,
+   "fat": 14,
    "note": "Rough estimate"
   }
  ]

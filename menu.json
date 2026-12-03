@@ -1,10 +1,10 @@
 {
  "mensa": "Mensa Campo",
- "date": "Wed 02 Dec 2026",
+ "date": "Thu 03 Dec 2026",
  "items": [
   {
-   "name_de": "Pizza Tomate Mozzarella",
-   "name_en": "Pizza tomato Mozzarella",
+   "name_de": "Pizza \"Verdure\",",
+   "name_en": "Pizza Verdure,",
    "category": "Special",
    "kcal": 800,
    "protein": 32,
@@ -23,23 +23,23 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Weizen-Frikadelle mit Apfel-Meerrettichsauce",
-   "name_en": "Weizen meatball with Apfel Meerrettichsauce",
-   "category": "Main",
-   "kcal": 600,
-   "protein": 38,
-   "carbs": 40,
-   "fat": 28,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Mettenden auf Grünkohl",
-   "name_en": "Mettenden on Grünkohl",
+   "name_de": "Bami Goreng mit Sojasauce-Süß-Sauer",
+   "name_en": "Bami Goreng with Sojasauce sweet & sour",
    "category": "Main",
    "kcal": 600,
    "protein": 24,
    "carbs": 72,
    "fat": 22,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Putengeschnetzeltes mit Champignons",
+   "name_en": "Putengeschnetzeltes with mushroom s",
+   "category": "Main",
+   "kcal": 620,
+   "protein": 40,
+   "carbs": 70,
+   "fat": 18,
    "note": "Rough estimate"
   },
   {
@@ -53,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Mexikanisches Pfannengemüse Kaisergemüse",
-   "name_en": "Mexikanisches pan n vegetables mixed vegetables",
+   "name_de": "Rahmwirsing Erbsen-Möhrengemüse",
+   "name_en": "Rahmwirsing peas carrots vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -63,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bio Schnittlauchkartoffeln Kartoffelpüree, Bio Fusilli Nudeln",
-   "name_en": "Organic Schnittlauch potatoes potato mash , organic Fusilli noodles",
+   "name_de": "Bio Spätzle Reis",
+   "name_en": "Organic spaetzle rice",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -73,8 +73,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bio Bratkartoffeln",
-   "name_en": "Organic fried potatoes",
+   "name_de": "Runde Kartoffelkroketten",
+   "name_en": "Runde potato kroketten",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -93,8 +93,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Kürbissuppe",
-   "name_en": "Pumpkin soup",
+   "name_de": "Blumenkohl-Fenchel-Suppe",
+   "name_en": "Cauliflower Fenchel soup",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
@@ -103,8 +103,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Hartweizen-Pasta Hähnchenbruststreifen in grüne Pfeffer-Rahmsauce, Tofucurry \"Sumatra\", Rinderhackfleischsauce \"Bolognese Art\", Frische Bio Dinkel-Pasta, Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Hartweizen Pasta chicken breast strips in grüne pepper cream sauce , Tofucurry Sumatra, minced beef sauce Bolognese style, fresh organic Dinkel Pasta, tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Hartweizen-Pasta Hähnchen \"Teriaky\", Sojahacksauce \"Bolognese Art\", Carbonara, Tofucurry \"Sumatra\", Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Hartweizen Pasta chicken Teriaky, Sojahacksauce Bolognese style, Carbonara, Tofucurry Sumatra, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,
@@ -120,16 +120,6 @@
    "protein": 5,
    "carbs": 12,
    "fat": 9,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "\"Feijoada\", Orangenscheibe an Reis",
-   "name_en": "Feijoada, Orangenscheibe an rice",
-   "category": "Pan",
-   "kcal": 620,
-   "protein": 16,
-   "carbs": 100,
-   "fat": 14,
    "note": "Rough estimate"
   }
  ]

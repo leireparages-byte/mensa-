@@ -1,10 +1,10 @@
 {
  "mensa": "Mensa Campo",
- "date": "Thu 03 Dec 2026",
+ "date": "Fri 04 Dec 2026",
  "items": [
   {
-   "name_de": "Pizza \"Verdure\",",
-   "name_en": "Pizza Verdure,",
+   "name_de": "Pizza \"Salami\"",
+   "name_en": "Pizza Salami",
    "category": "Special",
    "kcal": 800,
    "protein": 32,
@@ -23,6 +23,26 @@
    "note": "Rough estimate"
   },
   {
+   "name_de": "\"Tocanita\" Bohnengulasch nach rumänischer Art",
+   "name_en": "Tocanita beans goulash nach rumänischer style",
+   "category": "Main",
+   "kcal": 600,
+   "protein": 38,
+   "carbs": 40,
+   "fat": 28,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Alaska Seelachsfilet mit Zucchini-Dillsauce",
+   "name_en": "Alaska pollock filet with Zucchini Dillsauce",
+   "category": "Main",
+   "kcal": 580,
+   "protein": 36,
+   "carbs": 55,
+   "fat": 22,
+   "note": "Rough estimate"
+  },
+  {
    "name_de": "Bami Goreng mit Sojasauce-Süß-Sauer",
    "name_en": "Bami Goreng with Sojasauce sweet & sour",
    "category": "Main",
@@ -30,16 +50,6 @@
    "protein": 24,
    "carbs": 72,
    "fat": 22,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Putengeschnetzeltes mit Champignons",
-   "name_en": "Putengeschnetzeltes with mushroom s",
-   "category": "Main",
-   "kcal": 620,
-   "protein": 40,
-   "carbs": 70,
-   "fat": 18,
    "note": "Rough estimate"
   },
   {
@@ -53,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Rahmwirsing Erbsen-Möhrengemüse",
-   "name_en": "Rahmwirsing peas carrots vegetables",
+   "name_de": "Blattspinat Leipziger Allerlei",
+   "name_en": "Blatt spinach Leipziger Allerlei",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -63,8 +73,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bio Spätzle Reis",
-   "name_en": "Organic spaetzle rice",
+   "name_de": "Bio Petersilienkartoffeln Zartweizen",
+   "name_en": "Organic Petersilien potatoes Zartweizen",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -73,13 +83,13 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Runde Kartoffelkroketten",
-   "name_en": "Runde potato kroketten",
+   "name_de": "Potato Wedges",
+   "name_en": "Potato Wedges",
    "category": "Side",
-   "kcal": 260,
-   "protein": 8,
-   "carbs": 52,
-   "fat": 2,
+   "kcal": 150,
+   "protein": 4,
+   "carbs": 25,
+   "fat": 3,
    "note": "Rough estimate"
   },
   {
@@ -103,8 +113,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Hartweizen-Pasta Hähnchen \"Teriaky\", Sojahacksauce \"Bolognese Art\", Carbonara, Tofucurry \"Sumatra\", Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Hartweizen Pasta chicken Teriaky, Sojahacksauce Bolognese style, Carbonara, Tofucurry Sumatra, tomato Sugo, basil Pesto",
+   "name_de": "Süßes Schmankerl Germknödel mit Vanillesauce",
+   "name_en": "Süßes Schmankerl Germ dumplings with Vanillesauce",
+   "category": "Soup",
+   "kcal": 230,
+   "protein": 7,
+   "carbs": 32,
+   "fat": 7,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Frische Bio Hartweizen-Pasta Thai Fischcurry, Gorgonzolasauce, Kürbissauce, Hähnchen \"Teriaky\", Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Hartweizen Pasta Thai fish curry, Gorgonzolasauce, pumpkin sauce, chicken Teriaky, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,

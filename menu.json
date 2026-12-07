@@ -1,17 +1,7 @@
 {
  "mensa": "Mensa Campo",
- "date": "Fri 04 Dec 2026",
+ "date": "Mon 07 Dec 2026",
  "items": [
-  {
-   "name_de": "Pizza \"Salami\"",
-   "name_en": "Pizza Salami",
-   "category": "Special",
-   "kcal": 800,
-   "protein": 32,
-   "carbs": 100,
-   "fat": 28,
-   "note": "Rough estimate"
-  },
   {
    "name_de": "Pizza \"Margherita\"",
    "name_en": "Pizza Margherita",
@@ -23,38 +13,38 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "\"Tocanita\" Bohnengulasch nach rumänischer Art",
-   "name_en": "Tocanita beans goulash nach rumänischer style",
-   "category": "Main",
-   "kcal": 600,
-   "protein": 38,
-   "carbs": 40,
+   "name_de": "Pizza \"Champignon\"",
+   "name_en": "Pizza mushroom",
+   "category": "Special",
+   "kcal": 800,
+   "protein": 32,
+   "carbs": 100,
    "fat": 28,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Alaska Seelachsfilet mit Zucchini-Dillsauce",
-   "name_en": "Alaska pollock filet with Zucchini Dillsauce",
+   "name_de": "Auberginen-Curry mit Kichererbsen",
+   "name_en": "Auberginen Curry with chickpeas",
    "category": "Main",
-   "kcal": 580,
-   "protein": 36,
-   "carbs": 55,
-   "fat": 22,
+   "kcal": 620,
+   "protein": 22,
+   "carbs": 88,
+   "fat": 16,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bami Goreng mit Sojasauce-Süß-Sauer",
-   "name_en": "Bami Goreng with Sojasauce sweet & sour",
+   "name_de": "Cordon-bleu vom Hähnchen mit Frischkäse-Lauchsauce",
+   "name_en": "Cordon bleu from the chicken with Frischkäse Lauchsauce",
    "category": "Main",
-   "kcal": 600,
-   "protein": 24,
-   "carbs": 72,
-   "fat": 22,
+   "kcal": 560,
+   "protein": 34,
+   "carbs": 28,
+   "fat": 33,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Mix-Blattsalat",
-   "name_en": "Mix leaf salad",
+   "name_de": "Mix-Blattsalat Dressing",
+   "name_en": "Mix leaf salad Dressing",
    "category": "Side",
    "kcal": 70,
    "protein": 2,
@@ -63,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Blattspinat Leipziger Allerlei",
-   "name_en": "Blatt spinach Leipziger Allerlei",
+   "name_de": "Möhrengemüse Kaisergemüse, Erbsen-Möhrengemüse, Bohnengulasch",
+   "name_en": "Carrots vegetables mixed vegetables , peas carrots vegetables , beans goulash",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -73,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bio Petersilienkartoffeln Zartweizen",
-   "name_en": "Organic Petersilien potatoes Zartweizen",
+   "name_de": "Pommes frites",
+   "name_en": "Fries frites",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -83,18 +73,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Potato Wedges",
-   "name_en": "Potato Wedges",
+   "name_de": "Basmatireis Bio Nudeln",
+   "name_en": "Basmati rice organic noodles",
    "category": "Side",
-   "kcal": 150,
-   "protein": 4,
-   "carbs": 25,
-   "fat": 3,
+   "kcal": 260,
+   "protein": 8,
+   "carbs": 52,
+   "fat": 2,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Obst",
-   "name_en": "Fruit",
+   "name_de": "Vanillepudding",
+   "name_en": "Vanillepudding",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -103,8 +93,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Blumenkohl-Fenchel-Suppe",
-   "name_en": "Cauliflower Fenchel soup",
+   "name_de": "Kartoffeleintopf",
+   "name_en": "Potato stew",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
@@ -113,18 +103,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Süßes Schmankerl Germknödel mit Vanillesauce",
-   "name_en": "Süßes Schmankerl Germ dumplings with Vanillesauce",
-   "category": "Soup",
-   "kcal": 230,
-   "protein": 7,
-   "carbs": 32,
-   "fat": 7,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Frische Bio Hartweizen-Pasta Thai Fischcurry, Gorgonzolasauce, Kürbissauce, Hähnchen \"Teriaky\", Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Hartweizen Pasta Thai fish curry, Gorgonzolasauce, pumpkin sauce, chicken Teriaky, tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Dinkel-Pasta Carbonara, Rinderhackfleischsauce \"Bolognese Art\", Sojahacksauce \"Bolognese Art\", Hähnchenbruststreifen mit Gemüse in Rahmsauce, Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta Carbonara, minced beef sauce Bolognese style, Sojahacksauce Bolognese style, chicken breast strips with vegetables in cream sauce , tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,

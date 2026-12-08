@@ -1,6 +1,6 @@
 {
  "mensa": "Mensa Campo",
- "date": "Mon 07 Dec 2026",
+ "date": "Tue 08 Dec 2026",
  "items": [
   {
    "name_de": "Pizza \"Margherita\"",
@@ -13,13 +13,33 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pizza \"Champignon\"",
-   "name_en": "Pizza mushroom",
+   "name_de": "Pizza \"Gorgonzola\"",
+   "name_en": "Pizza Gorgonzola",
    "category": "Special",
    "kcal": 800,
    "protein": 32,
    "carbs": 100,
    "fat": 28,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Scharfe Linsen-Bolo auf Bio Dinkel Fussili",
+   "name_en": "Scharfe lentils Bolo on organic Dinkel Fussili",
+   "category": "Main",
+   "kcal": 620,
+   "protein": 22,
+   "carbs": 88,
+   "fat": 16,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Bratwurst mit Senf-Kümmelsauce",
+   "name_en": "Brat sausage with mustard Kümmelsauce",
+   "category": "Main",
+   "kcal": 700,
+   "protein": 24,
+   "carbs": 55,
+   "fat": 42,
    "note": "Rough estimate"
   },
   {
@@ -33,18 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Cordon-bleu vom Hähnchen mit Frischkäse-Lauchsauce",
-   "name_en": "Cordon bleu from the chicken with Frischkäse Lauchsauce",
-   "category": "Main",
-   "kcal": 560,
-   "protein": 34,
-   "carbs": 28,
-   "fat": 33,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Mix-Blattsalat Dressing",
-   "name_en": "Mix leaf salad Dressing",
+   "name_de": "Mix-Blattsalat",
+   "name_en": "Mix leaf salad",
    "category": "Side",
    "kcal": 70,
    "protein": 2,
@@ -53,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Möhrengemüse Kaisergemüse, Erbsen-Möhrengemüse, Bohnengulasch",
-   "name_en": "Carrots vegetables mixed vegetables , peas carrots vegetables , beans goulash",
+   "name_de": "Sauerkraut Couscous Gemüsemischung, Kaisergemüse",
+   "name_en": "Sauerkraut Couscous vegetables mischung, mixed vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -63,8 +73,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pommes frites",
-   "name_en": "Fries frites",
+   "name_de": "Bratkartoffeln Herzoginkartoffeln",
+   "name_en": "Fried potatoes Herzogin potatoes",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -73,8 +83,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Basmatireis Bio Nudeln",
-   "name_en": "Basmati rice organic noodles",
+   "name_de": "Kartoffelpüree Bio Salzkartoffeln, Semmelknödel",
+   "name_en": "Potato mash organic Salz potatoes , Semmel dumplings",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -83,8 +93,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Vanillepudding",
-   "name_en": "Vanillepudding",
+   "name_de": "Heidelbeerquark",
+   "name_en": "Heidelbeerquark",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -93,8 +103,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Kartoffeleintopf",
-   "name_en": "Potato stew",
+   "name_de": "Erbseneintopf Kartoffeleintopf",
+   "name_en": "Peas stew potato stew",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
@@ -103,8 +113,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Carbonara, Rinderhackfleischsauce \"Bolognese Art\", Sojahacksauce \"Bolognese Art\", Hähnchenbruststreifen mit Gemüse in Rahmsauce, Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta Carbonara, minced beef sauce Bolognese style, Sojahacksauce Bolognese style, chicken breast strips with vegetables in cream sauce , tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Dinkel-Pasta Hähnchen Curry mit Kokosmilch, Sojahacksauce \"Bolognese Art\", Champignons a la creme, vegan, Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta chicken Curry with coconut milch, Sojahacksauce Bolognese style, mushroom s a la creme, vegan, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,

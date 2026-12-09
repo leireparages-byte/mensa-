@@ -1,6 +1,6 @@
 {
  "mensa": "Mensa Campo",
- "date": "Tue 08 Dec 2026",
+ "date": "Wed 09 Dec 2026",
  "items": [
   {
    "name_de": "Pizza \"Margherita\"",
@@ -13,8 +13,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pizza \"Gorgonzola\"",
-   "name_en": "Pizza Gorgonzola",
+   "name_de": "Pizza \"Hähnchen Döner\"",
+   "name_en": "Pizza chicken doner",
    "category": "Special",
    "kcal": 800,
    "protein": 32,
@@ -23,33 +23,23 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Scharfe Linsen-Bolo auf Bio Dinkel Fussili",
-   "name_en": "Scharfe lentils Bolo on organic Dinkel Fussili",
+   "name_de": "Gemüsemaultaschen mit Veloute",
+   "name_en": "Vegetables maultaschen with Veloute",
    "category": "Main",
-   "kcal": 620,
-   "protein": 22,
-   "carbs": 88,
+   "kcal": 540,
+   "protein": 18,
+   "carbs": 75,
    "fat": 16,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bratwurst mit Senf-Kümmelsauce",
-   "name_en": "Brat sausage with mustard Kümmelsauce",
-   "category": "Main",
-   "kcal": 700,
-   "protein": 24,
-   "carbs": 55,
-   "fat": 42,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Auberginen-Curry mit Kichererbsen",
-   "name_en": "Auberginen Curry with chickpeas",
+   "name_de": "Gebackene Zwiebel-Hähnchenbrust in Rahmsauce",
+   "name_en": "Baked onion chicken breast in cream sauce",
    "category": "Main",
    "kcal": 620,
-   "protein": 22,
-   "carbs": 88,
-   "fat": 16,
+   "protein": 40,
+   "carbs": 70,
+   "fat": 18,
    "note": "Rough estimate"
   },
   {
@@ -63,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Sauerkraut Couscous Gemüsemischung, Kaisergemüse",
-   "name_en": "Sauerkraut Couscous vegetables mischung, mixed vegetables",
+   "name_de": "Sommergemüse Kaisergemüse, an Gemüse-Couscous, Wirsinggemüse",
+   "name_en": "Sommer vegetables mixed vegetables , an vegetables Couscous, Wirsing vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -73,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bratkartoffeln Herzoginkartoffeln",
-   "name_en": "Fried potatoes Herzogin potatoes",
+   "name_de": "Reis Semmelknödel, Bio Salzkartoffeln",
+   "name_en": "Rice Semmel dumplings , organic Salz potatoes",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -83,18 +73,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Kartoffelpüree Bio Salzkartoffeln, Semmelknödel",
-   "name_en": "Potato mash organic Salz potatoes , Semmel dumplings",
+   "name_de": "Semmelknödel",
+   "name_en": "Semmel dumplings",
    "category": "Side",
-   "kcal": 260,
-   "protein": 8,
-   "carbs": 52,
-   "fat": 2,
+   "kcal": 150,
+   "protein": 4,
+   "carbs": 25,
+   "fat": 3,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Heidelbeerquark",
-   "name_en": "Heidelbeerquark",
+   "name_de": "Mandarinenquark",
+   "name_en": "Mandarinenquark",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -103,8 +93,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Erbseneintopf Kartoffeleintopf",
-   "name_en": "Peas stew potato stew",
+   "name_de": "Tomatensuppe mit Reisnudeln Erbseneintopf",
+   "name_en": "Tomato soup with rice noodles peas stew",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
@@ -113,8 +103,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Hähnchen Curry mit Kokosmilch, Sojahacksauce \"Bolognese Art\", Champignons a la creme, vegan, Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta chicken Curry with coconut milch, Sojahacksauce Bolognese style, mushroom s a la creme, vegan, tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Dinkel-Pasta Hähnchen Curry mit Kokosmilch, Sojahacksauce \"Bolognese Art\", Champignons a la creme, Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta chicken Curry with coconut milch, Sojahacksauce Bolognese style, mushroom s a la creme, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,
@@ -130,6 +120,16 @@
    "protein": 5,
    "carbs": 12,
    "fat": 9,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Weihnachtsessen: Kürbis-Linsen-Lasagne mit Ricotta an Maronenrahmsauce",
+   "name_en": "Weihnachtsessen: pumpkin lentils Lasagne with Ricotta an Maronen cream sauce",
+   "category": "Pan",
+   "kcal": 700,
+   "protein": 26,
+   "carbs": 95,
+   "fat": 24,
    "note": "Rough estimate"
   }
  ]

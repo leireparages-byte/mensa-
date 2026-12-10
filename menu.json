@@ -1,6 +1,6 @@
 {
  "mensa": "Mensa Campo",
- "date": "Wed 09 Dec 2026",
+ "date": "Thu 10 Dec 2026",
  "items": [
   {
    "name_de": "Pizza \"Margherita\"",
@@ -13,8 +13,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pizza \"Hähnchen Döner\"",
-   "name_en": "Pizza chicken doner",
+   "name_de": "Pizza \"Verdure\" Vegan",
+   "name_en": "Pizza Verdure Vegan",
    "category": "Special",
    "kcal": 800,
    "protein": 32,
@@ -23,8 +23,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Gemüsemaultaschen mit Veloute",
-   "name_en": "Vegetables maultaschen with Veloute",
+   "name_de": "Frühlingsrolle mit Gemüsefüllung an Sojasauce-Süß-Sauer",
+   "name_en": "Frühlingsrolle with vegetables füllung an Sojasauce sweet & sour",
    "category": "Main",
    "kcal": 540,
    "protein": 18,
@@ -33,13 +33,13 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Gebackene Zwiebel-Hähnchenbrust in Rahmsauce",
-   "name_en": "Baked onion chicken breast in cream sauce",
+   "name_de": "Putengulasch \"Gärtnerin\"",
+   "name_en": "Puten goulash Gärtnerin",
    "category": "Main",
-   "kcal": 620,
-   "protein": 40,
-   "carbs": 70,
-   "fat": 18,
+   "kcal": 600,
+   "protein": 38,
+   "carbs": 40,
+   "fat": 28,
    "note": "Rough estimate"
   },
   {
@@ -53,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Sommergemüse Kaisergemüse, an Gemüse-Couscous, Wirsinggemüse",
-   "name_en": "Sommer vegetables mixed vegetables , an vegetables Couscous, Wirsing vegetables",
+   "name_de": "Wirsinggemüse Broccoli, Erbsen-Maisgemüse",
+   "name_en": "Wirsing vegetables Broccoli, peas corn vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -63,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Reis Semmelknödel, Bio Salzkartoffeln",
-   "name_en": "Rice Semmel dumplings , organic Salz potatoes",
+   "name_de": "Herzoginkartoffeln",
+   "name_en": "Herzogin potatoes",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -73,18 +73,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Semmelknödel",
-   "name_en": "Semmel dumplings",
+   "name_de": "Reis Bio Spätzle",
+   "name_en": "Rice organic spaetzle",
    "category": "Side",
-   "kcal": 150,
-   "protein": 4,
-   "carbs": 25,
-   "fat": 3,
+   "kcal": 260,
+   "protein": 8,
+   "carbs": 52,
+   "fat": 2,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Mandarinenquark",
-   "name_en": "Mandarinenquark",
+   "name_de": "Schokopudding",
+   "name_en": "Schokopudding",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -93,23 +93,13 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Tomatensuppe mit Reisnudeln Erbseneintopf",
-   "name_en": "Tomato soup with rice noodles peas stew",
+   "name_de": "Weiße-Bohneneintopf",
+   "name_en": "Weiße beans stew",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
    "carbs": 32,
    "fat": 7,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Frische Bio Dinkel-Pasta Hähnchen Curry mit Kokosmilch, Sojahacksauce \"Bolognese Art\", Champignons a la creme, Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta chicken Curry with coconut milch, Sojahacksauce Bolognese style, mushroom s a la creme, tomato Sugo, basil Pesto",
-   "category": "Buffet",
-   "kcal": 150,
-   "protein": 5,
-   "carbs": 12,
-   "fat": 9,
    "note": "Rough estimate"
   },
   {
@@ -123,13 +113,13 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Weihnachtsessen: Kürbis-Linsen-Lasagne mit Ricotta an Maronenrahmsauce",
-   "name_en": "Weihnachtsessen: pumpkin lentils Lasagne with Ricotta an Maronen cream sauce",
-   "category": "Pan",
-   "kcal": 700,
-   "protein": 26,
-   "carbs": 95,
-   "fat": 24,
+   "name_de": "Frische Bio Dinkel-Pasta Tofucurry \"Sumatra\", Rinderhackfleischsauce \"Bolognese Art\", Hähnchenbruststreifen in Champignon-Rahmsauce, Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta Tofucurry Sumatra, minced beef sauce Bolognese style, chicken breast strips in mushroom cream sauce , tomato Sugo, basil Pesto",
+   "category": "Buffet",
+   "kcal": 150,
+   "protein": 5,
+   "carbs": 12,
+   "fat": 9,
    "note": "Rough estimate"
   }
  ]

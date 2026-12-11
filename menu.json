@@ -1,35 +1,25 @@
 {
  "mensa": "Mensa Campo",
- "date": "Thu 10 Dec 2026",
+ "date": "Fri 11 Dec 2026",
  "items": [
   {
-   "name_de": "Pizza \"Margherita\"",
-   "name_en": "Pizza Margherita",
-   "category": "Special",
-   "kcal": 800,
-   "protein": 32,
-   "carbs": 100,
-   "fat": 28,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Pizza \"Verdure\" Vegan",
-   "name_en": "Pizza Verdure Vegan",
-   "category": "Special",
-   "kcal": 800,
-   "protein": 32,
-   "carbs": 100,
-   "fat": 28,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Frühlingsrolle mit Gemüsefüllung an Sojasauce-Süß-Sauer",
-   "name_en": "Frühlingsrolle with vegetables füllung an Sojasauce sweet & sour",
+   "name_de": "Steckrüben-Karotten-Soja Chili",
+   "name_en": "Steckrüben carrots soy Chili",
    "category": "Main",
-   "kcal": 540,
-   "protein": 18,
-   "carbs": 75,
+   "kcal": 620,
+   "protein": 22,
+   "carbs": 88,
    "fat": 16,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Backfisch mit Sauce Tartare",
+   "name_en": "Back fish with Sauce Tartare",
+   "category": "Main",
+   "kcal": 580,
+   "protein": 36,
+   "carbs": 55,
+   "fat": 22,
    "note": "Rough estimate"
   },
   {
@@ -53,8 +43,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Wirsinggemüse Broccoli, Erbsen-Maisgemüse",
-   "name_en": "Wirsing vegetables Broccoli, peas corn vegetables",
+   "name_de": "Blattspinat Erbsen-Maisgemüse, Kaisergemüse",
+   "name_en": "Blatt spinach peas corn vegetables , mixed vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -63,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Herzoginkartoffeln",
-   "name_en": "Herzogin potatoes",
+   "name_de": "Pommes frites Risolee",
+   "name_en": "Fries frites Risolee",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -73,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Reis Bio Spätzle",
-   "name_en": "Rice organic spaetzle",
+   "name_de": "Bio Salzkartoffeln Reis",
+   "name_en": "Organic Salz potatoes rice",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -83,8 +73,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Schokopudding",
-   "name_en": "Schokopudding",
+   "name_de": "Mandarinenquark Erdbeerquark",
+   "name_en": "Mandarinenquark Erdbeerquark",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -93,12 +83,12 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Weiße-Bohneneintopf",
-   "name_en": "Weiße beans stew",
-   "category": "Soup",
-   "kcal": 230,
-   "protein": 7,
-   "carbs": 32,
+   "name_de": "Süßes Schmankerl Pfannkuchen mit Quark-Rosinenfüllung mit Vanillesauce",
+   "name_en": "Süßes Schmankerl pancakes with Quark Rosinenfüllung with Vanillesauce",
+   "category": "Dessert",
+   "kcal": 220,
+   "protein": 6,
+   "carbs": 34,
    "fat": 7,
    "note": "Rough estimate"
   },
@@ -113,8 +103,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Tofucurry \"Sumatra\", Rinderhackfleischsauce \"Bolognese Art\", Hähnchenbruststreifen in Champignon-Rahmsauce, Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta Tofucurry Sumatra, minced beef sauce Bolognese style, chicken breast strips in mushroom cream sauce , tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Dinkel-Pasta Carbonara, Sojahacksauce \"Bolognese Art\", Tofucurry \"Sumatra\", Rinderhackfleischsauce \"Bolognese Art\", Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta Carbonara, Sojahacksauce Bolognese style, Tofucurry Sumatra, minced beef sauce Bolognese style, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,

@@ -1,15 +1,25 @@
 {
  "mensa": "Mensa Campo",
- "date": "Fri 11 Dec 2026",
+ "date": "Tue 15 Dec 2026",
  "items": [
   {
-   "name_de": "Steckrüben-Karotten-Soja Chili",
-   "name_en": "Steckrüben carrots soy Chili",
+   "name_de": "Chili sin Carne",
+   "name_en": "Chili sin Carne",
    "category": "Main",
    "kcal": 620,
    "protein": 22,
    "carbs": 88,
    "fat": 16,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Spaghetti \"Carbonara Art\"",
+   "name_en": "Spaghetti Carbonara style",
+   "category": "Main",
+   "kcal": 700,
+   "protein": 26,
+   "carbs": 95,
+   "fat": 24,
    "note": "Rough estimate"
   },
   {
@@ -23,28 +33,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Putengulasch \"Gärtnerin\"",
-   "name_en": "Puten goulash Gärtnerin",
-   "category": "Main",
-   "kcal": 600,
-   "protein": 38,
-   "carbs": 40,
-   "fat": 28,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Mix-Blattsalat",
-   "name_en": "Mix leaf salad",
-   "category": "Side",
-   "kcal": 70,
-   "protein": 2,
-   "carbs": 6,
-   "fat": 4,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Blattspinat Erbsen-Maisgemüse, Kaisergemüse",
-   "name_en": "Blatt spinach peas corn vegetables , mixed vegetables",
+   "name_de": "Leipziger Allerlei Kaisergemüse, Brechbohnen, Chinakohlgemüse",
+   "name_en": "Leipziger Allerlei mixed vegetables , Brech beans , Chinakohl vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -53,8 +43,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pommes frites Risolee",
-   "name_en": "Fries frites Risolee",
+   "name_de": "Runde Kartoffelkroketten",
+   "name_en": "Runde potato kroketten",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -63,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bio Salzkartoffeln Reis",
-   "name_en": "Organic Salz potatoes rice",
+   "name_de": "Reis Bio Salzkartoffeln, Bio Nudeln",
+   "name_en": "Rice organic Salz potatoes , organic noodles",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -73,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Mandarinenquark Erdbeerquark",
-   "name_en": "Mandarinenquark Erdbeerquark",
+   "name_de": "Latte Macchiatopudding",
+   "name_en": "Latte Macchiatopudding",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -83,12 +73,12 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Süßes Schmankerl Pfannkuchen mit Quark-Rosinenfüllung mit Vanillesauce",
-   "name_en": "Süßes Schmankerl pancakes with Quark Rosinenfüllung with Vanillesauce",
-   "category": "Dessert",
-   "kcal": 220,
-   "protein": 6,
-   "carbs": 34,
+   "name_de": "Grünkohleintopf",
+   "name_en": "Grünkohl stew",
+   "category": "Soup",
+   "kcal": 230,
+   "protein": 7,
+   "carbs": 32,
    "fat": 7,
    "note": "Rough estimate"
   },
@@ -103,8 +93,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Carbonara, Sojahacksauce \"Bolognese Art\", Tofucurry \"Sumatra\", Rinderhackfleischsauce \"Bolognese Art\", Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta Carbonara, Sojahacksauce Bolognese style, Tofucurry Sumatra, minced beef sauce Bolognese style, tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Dinkel-Pasta Putengulasch \"Gärtnerin\", Hähnchenbruststreifen in Maronen-Rahmsauce, Sojahacksauce \"Bolognese Art\", Rinderhackfleischsauce \"Bolognese Art\", Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta Puten goulash Gärtnerin, chicken breast strips in Maronen cream sauce , Sojahacksauce Bolognese style, minced beef sauce Bolognese style, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,

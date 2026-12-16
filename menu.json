@@ -1,10 +1,10 @@
 {
  "mensa": "Mensa Campo",
- "date": "Tue 15 Dec 2026",
+ "date": "Wed 16 Dec 2026",
  "items": [
   {
-   "name_de": "Chili sin Carne",
-   "name_en": "Chili sin Carne",
+   "name_de": "Spinat-Linsen-Curry",
+   "name_en": "Spinach lentils Curry",
    "category": "Main",
    "kcal": 620,
    "protein": 22,
@@ -13,28 +13,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Spaghetti \"Carbonara Art\"",
-   "name_en": "Spaghetti Carbonara style",
+   "name_de": "Lammhacksteaks auf Letscho \"Ungarische Art\"",
+   "name_en": "Lammhacksteaks on Letscho Ungarische style",
    "category": "Main",
-   "kcal": 700,
-   "protein": 26,
-   "carbs": 95,
-   "fat": 24,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Backfisch mit Sauce Tartare",
-   "name_en": "Back fish with Sauce Tartare",
-   "category": "Main",
-   "kcal": 580,
-   "protein": 36,
-   "carbs": 55,
+   "kcal": 600,
+   "protein": 24,
+   "carbs": 72,
    "fat": 22,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Leipziger Allerlei Kaisergemüse, Brechbohnen, Chinakohlgemüse",
-   "name_en": "Leipziger Allerlei mixed vegetables , Brech beans , Chinakohl vegetables",
+   "name_de": "Delikatessbohnen Couscous Gemüsemischung",
+   "name_en": "Delikatess beans Couscous vegetables mischung",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -43,8 +33,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Runde Kartoffelkroketten",
-   "name_en": "Runde potato kroketten",
+   "name_de": "Potato Wedges",
+   "name_en": "Potato Wedges",
+   "category": "Side",
+   "kcal": 150,
+   "protein": 4,
+   "carbs": 25,
+   "fat": 3,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Basmatireis Bulgur",
+   "name_en": "Basmati rice Bulgur",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -53,18 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Reis Bio Salzkartoffeln, Bio Nudeln",
-   "name_en": "Rice organic Salz potatoes , organic noodles",
-   "category": "Side",
-   "kcal": 260,
-   "protein": 8,
-   "carbs": 52,
-   "fat": 2,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Latte Macchiatopudding",
-   "name_en": "Latte Macchiatopudding",
+   "name_de": "Erdbeerjoghurt Mandarinenquark",
+   "name_en": "Erdbeer yoghurt Mandarinenquark",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -73,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Grünkohleintopf",
-   "name_en": "Grünkohl stew",
+   "name_de": "Hummussuppe mit Auberginen und Bulgur",
+   "name_en": "Hummus soup with Auberginen and Bulgur",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
@@ -93,8 +83,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Putengulasch \"Gärtnerin\", Hähnchenbruststreifen in Maronen-Rahmsauce, Sojahacksauce \"Bolognese Art\", Rinderhackfleischsauce \"Bolognese Art\", Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta Puten goulash Gärtnerin, chicken breast strips in Maronen cream sauce , Sojahacksauce Bolognese style, minced beef sauce Bolognese style, tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Dinkel-Pasta Champignons a la creme, Carbonara, Tofucurry \"Sumatra\", Hähnchenbruststreifen mit Gemüse in Rahmsauce, Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta mushroom s a la creme, Carbonara, Tofucurry Sumatra, chicken breast strips with vegetables in cream sauce , tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,

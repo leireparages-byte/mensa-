@@ -1,20 +1,20 @@
 {
  "mensa": "Mensa Campo",
- "date": "Thu 17 Dec 2026",
+ "date": "Fri 18 Dec 2026",
  "items": [
   {
-   "name_de": "\"Lieblingsschnitzel\" aus Weizen mit Lauchsauce",
-   "name_en": "Lieblingsschnitzel aus Weizen with Lauchsauce",
+   "name_de": "Spinat-Linsen-Curry",
+   "name_en": "Spinach lentils Curry",
    "category": "Main",
-   "kcal": 560,
-   "protein": 34,
-   "carbs": 28,
-   "fat": 33,
+   "kcal": 620,
+   "protein": 22,
+   "carbs": 88,
+   "fat": 16,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Rinderhackröllchen \"Toskana\"",
-   "name_en": "Minced beef röllchen Toskana",
+   "name_de": "Kibbelinge mit Joghurt-Kräuter-Mayo-Dip",
+   "name_en": "Kibbelinge with yoghurt herbs Mayo Dip",
    "category": "Main",
    "kcal": 600,
    "protein": 24,
@@ -23,8 +23,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Mediterranes Pfannengemüse Rosenkohl",
-   "name_en": "Mediterranes pan n vegetables Rosenkohl",
+   "name_de": "Hirse-Karotten-Auflauf mit Sonnenblumenkernen an Dipsauce Mojo rojo",
+   "name_en": "Hirse carrots bake with Sonnenblumenkernen an Dipsauce Mojo rojo",
+   "category": "Main",
+   "kcal": 620,
+   "protein": 20,
+   "carbs": 80,
+   "fat": 24,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Blattspinat Erbsen fein mit Kräutern, Möhrengemüse",
+   "name_en": "Blatt spinach peas fein with herbs n, carrots vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -33,8 +43,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Pommes-frites",
-   "name_en": "Fries frites",
+   "name_de": "Bratkartoffeln",
+   "name_en": "Fried potatoes",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -43,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Reis Bulgur, Bio Nudeln",
-   "name_en": "Rice Bulgur, organic noodles",
+   "name_de": "Bio Salzkartoffeln Bio Nudeln, Kartoffelpüree, Bulgur, Reis",
+   "name_en": "Organic Salz potatoes organic noodles , potato mash , Bulgur, rice",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -53,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Erdbeerjoghurt",
-   "name_en": "Erdbeer yoghurt",
+   "name_de": "Heidelbeerquark",
+   "name_en": "Heidelbeerquark",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -63,8 +73,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Kartoffelsuppe mit Minze und roten Linsen",
-   "name_en": "Potato soup with Minze and roten lentils",
+   "name_de": "Hummussuppe mit Auberginen und Bulgur",
+   "name_en": "Hummus soup with Auberginen and Bulgur",
+   "category": "Soup",
+   "kcal": 230,
+   "protein": 7,
+   "carbs": 32,
+   "fat": 7,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Süßes Schmankerl Griesspeise mit Pfirsichscheiben",
+   "name_en": "Süßes Schmankerl Griesspeise with Pfirsichscheiben",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,
@@ -83,8 +103,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Frische Bio Dinkel-Pasta Sojahacksauce \"Bolognese Art\", Carbonara, Gorgonzolasauce, Rinderhackfleischsauce \"Bolognese Art\", Tomaten-Sugo, Basilikum Pesto",
-   "name_en": "Fresh organic Dinkel Pasta Sojahacksauce Bolognese style, Carbonara, Gorgonzolasauce, minced beef sauce Bolognese style, tomato Sugo, basil Pesto",
+   "name_de": "Frische Bio Dinkel-Pasta Hähnchenbruststreifen in Champignon-Rahmsauce, Tofucurry \"Sumatra\", Gorgonzolasauce, Sojahacksauce \"Bolognese Art\", Carbonara, Tomaten-Sugo, Basilikum Pesto",
+   "name_en": "Fresh organic Dinkel Pasta chicken breast strips in mushroom cream sauce , Tofucurry Sumatra, Gorgonzolasauce, Sojahacksauce Bolognese style, Carbonara, tomato Sugo, basil Pesto",
    "category": "Buffet",
    "kcal": 150,
    "protein": 5,

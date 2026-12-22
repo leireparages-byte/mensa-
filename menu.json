@@ -1,30 +1,30 @@
 {
  "mensa": "Mensa Campo",
- "date": "Mon 21 Dec 2026",
+ "date": "Tue 22 Dec 2026",
  "items": [
   {
-   "name_de": "Kürbis-Mango-Curry mit Kichererbsen",
-   "name_en": "Pumpkin Mango Curry with chickpeas",
+   "name_de": "Spinat Cappelletti mit Tomatensauce",
+   "name_en": "Spinach Cappelletti with tomato sauce",
+   "category": "Main",
+   "kcal": 600,
+   "protein": 24,
+   "carbs": 72,
+   "fat": 22,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Indisches Hähnchengeschnetzeltes",
+   "name_en": "Indisches chicken geschnetzeltes",
    "category": "Main",
    "kcal": 620,
-   "protein": 22,
-   "carbs": 88,
-   "fat": 16,
+   "protein": 40,
+   "carbs": 70,
+   "fat": 18,
    "note": "Rough estimate"
   },
   {
-   "name_de": "Putenschnitzel mit Apfel-Zwiebelsauce",
-   "name_en": "Putenschnitzel with Apfel onion sauce",
-   "category": "Main",
-   "kcal": 560,
-   "protein": 34,
-   "carbs": 28,
-   "fat": 33,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Mix-Blattsalat Dressing",
-   "name_en": "Mix leaf salad Dressing",
+   "name_de": "Mix-Blattsalat",
+   "name_en": "Mix leaf salad",
    "category": "Side",
    "kcal": 70,
    "protein": 2,
@@ -33,8 +33,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Leipziger Allerlei Brechbohnen, Blattspinat",
-   "name_en": "Leipziger Allerlei Brech beans , Blatt spinach",
+   "name_de": "Mediterranes Pfannengemüse Bohnengemüse, Leipziger Allerlei, Kaisergemüse",
+   "name_en": "Mediterranes pan n vegetables beans vegetables , Leipziger Allerlei, mixed vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -43,8 +43,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bratkartoffeln",
-   "name_en": "Fried potatoes",
+   "name_de": "Bratkartoffel, Pommes Risolee",
+   "name_en": "Brat potato , fries Risolee",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -53,8 +53,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bio Nudeln Bio Spätzle, Hirse-Pfanne mit Gemüse, Basmatireis",
-   "name_en": "Organic noodles organic spaetzle , Hirse pan with vegetables , basmati rice",
+   "name_de": "Vollkornreis Bio Nudeln, Bio Salzkartoffeln",
+   "name_en": "Whole grain rice organic noodles , organic Salz potatoes",
    "category": "Side",
    "kcal": 260,
    "protein": 8,
@@ -63,8 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Schokopudding",
-   "name_en": "Schokopudding",
+   "name_de": "Kirschquark",
+   "name_en": "Kirschquark",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
@@ -73,8 +73,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "\"Bissara\" marokkanischer Dicke-Bohnen-Suppe",
-   "name_en": "Bissara marokkanischer Dicke beans soup",
+   "name_de": "Wirsingeintopf mit Wiesenpilzen",
+   "name_en": "Wirsing stew with Wiesen mushrooms n",
    "category": "Soup",
    "kcal": 230,
    "protein": 7,

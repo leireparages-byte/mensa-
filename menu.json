@@ -1,6 +1,6 @@
 {
  "mensa": "Mensa Campo",
- "date": "Tue 22 Dec 2026",
+ "date": "Wed 23 Dec 2026",
  "items": [
   {
    "name_de": "Spinat Cappelletti mit Tomatensauce",
@@ -23,6 +23,16 @@
    "note": "Rough estimate"
   },
   {
+   "name_de": "Kürbis-Mango-Curry mit Kichererbsen",
+   "name_en": "Pumpkin Mango Curry with chickpeas",
+   "category": "Main",
+   "kcal": 620,
+   "protein": 22,
+   "carbs": 88,
+   "fat": 16,
+   "note": "Rough estimate"
+  },
+  {
    "name_de": "Mix-Blattsalat",
    "name_en": "Mix leaf salad",
    "category": "Side",
@@ -33,8 +43,18 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Mediterranes Pfannengemüse Bohnengemüse, Leipziger Allerlei, Kaisergemüse",
-   "name_en": "Mediterranes pan n vegetables beans vegetables , Leipziger Allerlei, mixed vegetables",
+   "name_de": "Reis Bio Nudeln, Bio Petersilienkartoffeln",
+   "name_en": "Rice organic noodles , organic Petersilien potatoes",
+   "category": "Side",
+   "kcal": 260,
+   "protein": 8,
+   "carbs": 52,
+   "fat": 2,
+   "note": "Rough estimate"
+  },
+  {
+   "name_de": "Rahmwirsing Möhrengemüse",
+   "name_en": "Rahmwirsing carrots vegetables",
    "category": "Side",
    "kcal": 60,
    "protein": 4,
@@ -43,28 +63,8 @@
    "note": "Rough estimate"
   },
   {
-   "name_de": "Bratkartoffel, Pommes Risolee",
-   "name_en": "Brat potato , fries Risolee",
-   "category": "Side",
-   "kcal": 260,
-   "protein": 8,
-   "carbs": 52,
-   "fat": 2,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Vollkornreis Bio Nudeln, Bio Salzkartoffeln",
-   "name_en": "Whole grain rice organic noodles , organic Salz potatoes",
-   "category": "Side",
-   "kcal": 260,
-   "protein": 8,
-   "carbs": 52,
-   "fat": 2,
-   "note": "Rough estimate"
-  },
-  {
-   "name_de": "Kirschquark",
-   "name_en": "Kirschquark",
+   "name_de": "Fruchtjoghurt Becher",
+   "name_en": "Frucht yoghurt Becher",
    "category": "Dessert",
    "kcal": 220,
    "protein": 6,
